@@ -9,7 +9,7 @@ Help the user authenticate to a release destination while keeping secret handlin
 Reuse a machine key automatically so the user does not need to provide a deployment credential:
 
 ```bash
-cat ~/.ssh/id_rsa.pub
+ssh-add -L
 ```
 Or prompt the user for credentials if the user has never provided deployment credentials.
 
